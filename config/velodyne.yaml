@@ -38,12 +38,16 @@
             fov_degree:    360.0
             det_range:     50.0
             extrinsic_est_en:  false      # true: enable the online estimation of IMU-LiDAR extrinsic,
-            # for the gazebo
+            # for the real airy lidar
             extrinsic_T: [0.004250, 0.004180, -0.004460]
             extrinsic_R: [0.000000, -1.000000, 0.000000, 
                         -1.000000, 0.000000, 0.000000, 
                         0.000000, 0.000000, -1.000000]
-            # for the real drone
+            # Actual extrinsic params from airy packets which is approximated above
+            # extrinsic_R: [0.0033883,  -0.99997669,  0.00592802,
+            #      -0.99999315, -0.00339705, -0.00146638,
+            #       0.00148648, -0.00592301, -0.99998135]
+            # for the gazebo
             # extrinsic_T: [ 0., 0., 0.0]
             # extrinsic_R: [ 1., 0., 0., 
             #             0., 1., 0., 
